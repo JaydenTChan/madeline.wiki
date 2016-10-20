@@ -39,7 +39,7 @@ The code for that is located in **ChapterExamples/chPart1.gml** & **ChapterExamp
 ### global.log
 This list is used exclusively to display information to the player.
 In every chapter for each piece of dialogue it is added to this list.
-The scripts in **Message Log/* **handle this.
+The scripts in **Message Log/*** handle this.
 
 ## Using Lists
 The documentation for lists can be found [here].(https://docs.yoyogames.com/source/dadiospice/002_reference/data%20structures/ds%20lists/index.html)
