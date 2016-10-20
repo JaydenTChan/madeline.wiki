@@ -1,6 +1,8 @@
 There's a script titled "How_To_make_a_new_Chapter" which should explain most things.
 However, I figured it might be useful to also put some information here.
 
+# [General Documentation for Game Maker](https://docs.yoyogames.com/)
+
 ***
 
 ##First some things to keep things roughly organized:
@@ -42,7 +44,7 @@ In every chapter for each piece of dialogue it is added to this list.
 The scripts in **Message Log/*** handle this.
 
 ## Using Lists
-The documentation for lists can be found [here].(https://docs.yoyogames.com/source/dadiospice/002_reference/data%20structures/ds%20lists/index.html)
+The documentation for lists can be found [here](https://docs.yoyogames.com/source/dadiospice/002_reference/data%20structures/ds%20lists/index.html).
 
 Note: You can only store real integers and strings in lists.
 
