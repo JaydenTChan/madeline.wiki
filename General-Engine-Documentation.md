@@ -23,7 +23,7 @@ There's 3 global lists to save variables to. They work roughly like python dicti
 ### global.actions
 Use this to check for whether or not the player has completed an action.
 For example I used this in the demo to check if the player has showered yet.
-The code for that is located in **Chapter1/ch1Part1.gml**
+The code for that is located in **ChapterExamples/chPart1.gml**
 
 ### global.evidence
 Use this to save the evidence the player collects at the end of each chapter.
@@ -34,7 +34,7 @@ When you put in new evidence to be used make sure to edit **General/evidenceList
 Use this to save what the player has on him.
 For example I used this in the demo to allow the player to pick up a teddy in his sister's room.
 Then in Chapter 1 part 2 I had it so that if you had the teddy you could ask mom a direct question about it.
-The code for that is located in **Chapter1/ch1Part1.gml** & **Chapter1/ch1Part2.gml**
+The code for that is located in **ChapterExamples/chPart1.gml** & **ChapterExamples/chPart2.gml**
 
 ### global.log
 This list is used exclusively to display information to the player.
