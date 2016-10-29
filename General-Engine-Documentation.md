@@ -43,7 +43,40 @@ This list is used exclusively to display information to the player.
 In every chapter for each piece of dialogue it is added to this list.
 The scripts in **Message Log/*** handle this.
 
-## Using Lists
+## Since Commit 17 List Functions are no longer used in scripting chapters.
+Instead, use the following:
+
+### addAction(string);
+Adds an action to the global.actions list. Replaces the following code:
+ds_list_add(global.actions, string);
+
+### checkAction(string);
+Check for an action in the global.actions list. Returns true if it exists and false otherwise.
+Replaces the following code:
+ds_list_find_index(global.actions, string);
+
+### removeAction(string);
+Removes the action from global.actions list. Replaces the following code:
+ds_list_delete(global.actions, ds_list_find_index(global.actions, string));
+
+### addInventory(string);
+Adds an inventory item to the global.inventory list.
+ds_list_add(global.inventory, string);
+
+### checkInventory(string);
+Checks for an item in the global.inventory list. Returns true is it exists and false otherwise.
+Replaces the following code:
+ds_list_find_index(global.inventory, string);
+
+### removeInventory(string);
+Removes an item from global.inventory list. Replaces the following code:
+ds_list_delete(global.inventory, ds_list_find_index(global.inventory, string));
+
+### msg(string);
+Adds the message to the player's message log, replaces the following code:
+ds_list_add(global.log, string);
+
+## Using Lists: Deprecated in Chapter Scripts
 The documentation for lists can be found [here](https://docs.yoyogames.com/source/dadiospice/002_reference/data%20structures/ds%20lists/index.html).
 
 Note: You can only store real integers and strings in lists.
